@@ -1,4 +1,3 @@
-# An-Abnormality-based-low-energy-transmission-for-WBAN
 # An Abnormality-Based Low-Energy Transmission Model for WBAN
 
 ## Project Overview
